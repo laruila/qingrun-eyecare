@@ -54,7 +54,7 @@
 也可以在命令行执行：
 
 ```powershell
-.\QingRunEyeCare.exe --restore --silent
+.\清润护眼.exe --restore --silent
 ```
 
 如果没有需要恢复的色彩，该命令会安全返回成功。
@@ -66,13 +66,13 @@
 诊断只读取并写回当前曲线，不改变视觉颜色：
 
 ```powershell
-.\QingRunEyeCare.exe --diagnose --silent --output diagnostic.txt
+.\清润护眼.exe --diagnose --silent --output diagnostic.txt
 ```
 
 完整自检会短暂切换全部预设，并验证最终恢复：
 
 ```powershell
-.\QingRunEyeCare.exe --self-test --silent --output self-test.txt
+.\清润护眼.exe --self-test --silent --output self-test.txt
 ```
 
 退出代码 `0` 表示成功，`2` 表示检测或功能失败，`3` 表示结果文件写入失败。
