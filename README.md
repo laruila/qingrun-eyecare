@@ -1,6 +1,6 @@
 # 清润护眼
 
-清润护眼是一款轻量、可逆的 Windows 全局护眼配色工具。它通过 Windows Gamma Ramp 调整整个桌面的显示色彩，菜单、窗口、浏览器和其他桌面应用会同步呈现更柔和的色调。
+清润护眼是一款轻量、可逆的 Windows 全局护眼配色工具。通过 Windows Gamma Ramp 调整整个桌面的显示色彩，菜单、窗口、浏览器和其他桌面应用会同步呈现更柔和的色调。
 
 当前稳定版本：`1.1.2`
 
@@ -9,9 +9,9 @@
 
 ![清润护眼界面](docs/screenshot.jpg)
 
-## 项目来源
+## 项目编码
 
-**本项目是独立开发的，不是 OpenCareEyes 源码的修改版。** 开发时参考了用户提出的护眼需求和 OpenCareEyes 的产品方向，但没有复制或修改 OpenCareEyes 的源代码、资源或二进制文件。实现使用 C# WinForms 与 Windows Gamma Ramp API 从零编写。
+本项目使用 C# WinForms 与 Windows Gamma Ramp API 编写。
 
 ## 主要特性
 
@@ -107,7 +107,7 @@ dist\QingRunEyeCare.exe
 
 ## SHA256
 
-`SHA256.txt` 保存发布 EXE 的 SHA256 指纹。SHA256 不是密码或加密，它用于确认文件内容没有在下载或传输过程中被改变。PowerShell 校验方法：
+`SHA256.txt` 保存发布 EXE 的 SHA256 指纹。SHA256 不是密码或加密，用于确认文件内容没有在下载或传输过程中被改变。PowerShell 校验方法：
 
 ```powershell
 Get-FileHash .\清润护眼.exe -Algorithm SHA256
