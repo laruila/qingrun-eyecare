@@ -4,7 +4,7 @@
 
 当前稳定版本：`1.1.2`
 
-![清润护眼界面](docs/screenshot.png)
+![清润护眼界面](docs/screenshot.jpg)
 
 ## 项目来源
 
