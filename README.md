@@ -4,6 +4,9 @@
 
 当前稳定版本：`1.1.2`
 
+项目主页：[github.com/laruila/qingrun-eyecare](https://github.com/laruila/qingrun-eyecare)  
+发布下载：[GitHub Releases](https://github.com/laruila/qingrun-eyecare/releases)
+
 ![清润护眼界面](docs/screenshot.jpg)
 
 ## 项目来源
